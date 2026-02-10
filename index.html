@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Electric Borders</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="main-container">
+    <svg class="svg-container">
+      <defs>
+        <filter id="turbulent-displace" colorInterpolationFilters="sRGB" x="-20%" y="-20%" width="140%" height="140%">
+          <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise1" seed="1" />
+          <feOffset in="noise1" dx="0" dy="0" result="offsetNoise1">
+            <animate attributeName="dy" values="700; 0" dur="6s" repeatCount="indefinite" calcMode="linear" />
+          </feOffset>
+
+          <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise2" seed="1" />
+          <feOffset in="noise2" dx="0" dy="0" result="offsetNoise2">
+            <animate attributeName="dy" values="0; -700" dur="6s" repeatCount="indefinite" calcMode="linear" />
+          </feOffset>
+
+          <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise1" seed="2" />
+          <feOffset in="noise1" dx="0" dy="0" result="offsetNoise3">
+            <animate attributeName="dx" values="490; 0" dur="6s" repeatCount="indefinite" calcMode="linear" />
+          </feOffset>
+
+          <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise2" seed="2" />
+          <feOffset in="noise2" dx="0" dy="0" result="offsetNoise4">
+            <animate attributeName="dx" values="0; -490" dur="6s" repeatCount="indefinite" calcMode="linear" />
+          </feOffset>
+
+          <feComposite in="offsetNoise1" in2="offsetNoise2" result="part1" />
+          <feComposite in="offsetNoise3" in2="offsetNoise4" result="part2" />
+          <feBlend in="part1" in2="part2" mode="color-dodge" result="combinedNoise" />
+
+          <feDisplacementMap in="SourceGraphic" in2="combinedNoise" scale="30" xChannelSelector="R" yChannelSelector="B" />
+        </filter>
+      </defs>
+    </svg>
+
+    <!-- Original card 1 -->
+    <div class="card-container">
+      <div class="inner-container">
+        <div class="border-outer">
+          <div class="main-card"></div>
+        </div>
+        <div class="glow-layer-1"></div>
+        <div class="glow-layer-2"></div>
+      </div>
+
+      <div class="overlay-1"></div>
+      <div class="overlay-2"></div>
+      <div class="background-glow"></div>
+
+      <div class="content-container">
+        <div class="content-top">
+          <div class="scrollbar-glass">Dramatic</div>
+          <p class="title">Electric Border</p>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="content-bottom">
+          <p class="description">In case you'd like to emphasize something very dramatically.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Original card 2 -->
+    <div class="card-container1">
+      <div class="inner-container1">
+        <div class="border-outer1">
+          <div class="main-card1"></div>
+        </div>
+        <div class="glow-layer-11"></div>
+        <div class="glow-layer-21"></div>
+      </div>
+
+      <div class="overlay-11"></div>
+      <div class="overlay-21"></div>
+      <div class="background-glow1"></div>
+
+      <div class="content-container1">
+        <div class="content-top1">
+          <div class="scrollbar-glass1">Dramatic</div>
+          <p class="title1">Electric Border</p>
+        </div>
+
+        <hr class="divider1" />
+
+        <div class="content-bottom1">
+          <p class="description1">In case you'd like to emphasize something very dramatically.</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- New replica: same as the two electric borders -->
+    <div class="card-container replica-orange">
+      <div class="inner-container">
+        <div class="border-outer">
+          <div class="main-card"></div>
+        </div>
+        <div class="glow-layer-1"></div>
+        <div class="glow-layer-2"></div>
+      </div>
+
+      <div class="overlay-1"></div>
+      <div class="overlay-2"></div>
+      <div class="background-glow"></div>
+
+      <div class="content-container">
+        <div class="content-top">
+          <div class="scrollbar-glass">Replica</div>
+          <p class="title">Electric Border</p>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="content-bottom">
+          <p class="description">Replica of original card.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Additional new replica (user requested) -->
+    <div class="card-container replica-green">
+      <div class="inner-container">
+        <div class="border-outer">
+          <div class="main-card"></div>
+        </div>
+        <div class="glow-layer-1"></div>
+        <div class="glow-layer-2"></div>
+      </div>
+
+      <div class="overlay-1"></div>
+      <div class="overlay-2"></div>
+      <div class="background-glow"></div>
+
+      <div class="content-container">
+        <div class="content-top">
+          <div class="scrollbar-glass">Replica</div>
+          <p class="title">Electric Border</p>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="content-bottom">
+          <p class="description">Replica of original card.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main class="main-container">
+      <svg class="svg-container">
+        <defs>
+          <filter id="turbulent-displace" colorInterpolationFilters="sRGB" x="-20%" y="-20%" width="140%" height="140%">
+            <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise1" seed="1" />
+            <feOffset in="noise1" dx="0" dy="0" result="offsetNoise1">
+              <animate attributeName="dy" values="700; 0" dur="6s" repeatCount="indefinite" calcMode="linear" />
+            </feOffset>
+
+            <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise2" seed="1" />
+            <feOffset in="noise2" dx="0" dy="0" result="offsetNoise2">
+              <animate attributeName="dy" values="0; -700" dur="6s" repeatCount="indefinite" calcMode="linear" />
+            </feOffset>
+
+            <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise1" seed="2" />
+            <feOffset in="noise1" dx="0" dy="0" result="offsetNoise3">
+              <animate attributeName="dx" values="490; 0" dur="6s" repeatCount="indefinite" calcMode="linear" />
+            </feOffset>
+
+            <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise2" seed="2" />
+            <feOffset in="noise2" dx="0" dy="0" result="offsetNoise4">
+              <animate attributeName="dx" values="0; -490" dur="6s" repeatCount="indefinite" calcMode="linear" />
+            </feOffset>
+
+            <feComposite in="offsetNoise1" in2="offsetNoise2" result="part1" />
+            <feComposite in="offsetNoise3" in2="offsetNoise4" result="part2" />
+            <feBlend in="part1" in2="part2" mode="color-dodge" result="combinedNoise" />
+
+            <feDisplacementMap in="SourceGraphic" in2="combinedNoise" scale="30" xChannelSelector="R" yChannelSelector="B" />
+          </filter>
+        </defs>
+      </svg>
+
+      <div class="card-container">
+        <div class="inner-container">
+          <div class="border-outer">
+            <div class="main-card"></div>
+          </div>
+          <div class="glow-layer-1"></div>
+          <div class="glow-layer-2"></div>
+        </div>
+
+        <div class="overlay-1"></div>
+        <div class="overlay-2"></div>
+        <div class="background-glow"></div>
+
+        <div class="content-container">
+          <div class="content-top">
+            <div class="scrollbar-glass">
+              Dramatic
+            </div>
+            <p class="title">Electric Border</p>
+          </div>
+
+          <hr class="divider" />
+
+          <div class="content-bottom">
+            <p class="description">In case you'd like to emphasize something very dramatically.</p>
+          </div>
+        </div>
+      </div>
+
+
+      <svg class="svg-container1">
+        <defs>
+          <filter id="turbulent-displace" colorInterpolationFilters="sRGB" x="-20%" y="-20%" width="140%" height="140%">
+            <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise1" seed="1" />
+            <feOffset in="noise1" dx="0" dy="0" result="offsetNoise1">
+              <animate attributeName="dy" values="700; 0" dur="6s" repeatCount="indefinite" calcMode="linear" />
+            </feOffset>
+
+            <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise2" seed="1" />
+            <feOffset in="noise2" dx="0" dy="0" result="offsetNoise2">
+              <animate attributeName="dy" values="0; -700" dur="6s" repeatCount="indefinite" calcMode="linear" />
+            </feOffset>
+
+            <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise1" seed="2" />
+            <feOffset in="noise1" dx="0" dy="0" result="offsetNoise3">
+              <animate attributeName="dx" values="490; 0" dur="6s" repeatCount="indefinite" calcMode="linear" />
+            </feOffset>
+
+            <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise2" seed="2" />
+            <feOffset in="noise2" dx="0" dy="0" result="offsetNoise4">
+              <animate attributeName="dx" values="0; -490" dur="6s" repeatCount="indefinite" calcMode="linear" />
+            </feOffset>
+
+            <feComposite in="offsetNoise1" in2="offsetNoise2" result="part1" />
+            <feComposite in="offsetNoise3" in2="offsetNoise4" result="part2" />
+            <feBlend in="part1" in2="part2" mode="color-dodge" result="combinedNoise" />
+
+            <feDisplacementMap in="SourceGraphic" in2="combinedNoise" scale="30" xChannelSelector="R" yChannelSelector="B" />
+          </filter>
+        </defs>
+      </svg>
+
+      <div class="card-container1">
+        <div class="inner-container1">
+          <div class="border-outer1">
+            <div class="main-card1"></div>
+          </div>
+          <div class="glow-layer-11"></div>
+          <div class="glow-layer-21"></div>
+        </div>
+
+        <div class="overlay-11"></div>
+        <div class="overlay-21"></div>
+        <div class="background-glow1"></div>
+
+        <div class="content-container1">
+          <div class="content-top1">
+            <div class="scrollbar-glass1">
+              Dramatic
+            </div>
+            <p class="title1">Electric Border</p>
+          </div>
+
+          <hr class="divider1" />
+
+          <div class="content-bottom1">
+            <p class="description1">In case you'd like to emphasize something very dramatically.</p>
+          </div>
+        </div>
+      </div>
+    </main>
+    </body>
+    </html>
+        <div class="eb-glow-1"></div>
+        <div class="eb-glow-2"></div>
+        <div class="eb-overlay"></div>
+        <div class="eb-bg"></div>
+        <div class="eb-label">Violet Arc <span class="sub">.violet</span></div>
+      </div>
+    </div>
+
+    <div class="electric orange">
+      <div class="eb-inner">
+        <div class="eb-border"><div class="eb-main"></div></div>
+        <div class="eb-glow-1"></div>
+        <div class="eb-glow-2"></div>
+        <div class="eb-overlay"></div>
+        <div class="eb-bg"></div>
+        <div class="eb-label">Ember Edge <span class="sub">.orange</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Additional demos: thickness, speed and vertical -->
+  <section class="demo-row" aria-label="Electric border demos 2">
+    <div class="electric cyan thin fast">
+      <div class="eb-inner">
+        <div class="eb-border"><div class="eb-main"></div></div>
+        <div class="eb-glow-1"></div>
+        <div class="eb-glow-2"></div>
+        <div class="eb-overlay"></div>
+        <div class="eb-bg"></div>
+        <div class="eb-label">Thin Fast <span class="sub">.thin .fast</span></div>
+      </div>
+    </div>
+
+    <div class="electric pink thick slow">
+      <div class="eb-inner">
+        <div class="eb-border"><div class="eb-main"></div></div>
+        <div class="eb-glow-1"></div>
+        <div class="eb-glow-2"></div>
+        <div class="eb-overlay"></div>
+        <div class="eb-bg"></div>
+        <div class="eb-label">Thick Slow <span class="sub">.thick .slow</span></div>
+      </div>
+    </div>
+
+    <div class="electric lime vertical fast">
+      <div class="eb-inner">
+        <div class="eb-border"><div class="eb-main"></div></div>
+        <div class="eb-glow-1"></div>
+        <div class="eb-glow-2"></div>
+        <div class="eb-overlay"></div>
+        <div class="eb-bg"></div>
+        <div class="eb-label">Vertical <span class="sub">.vertical</span></div>
+      </div>
+    </div>
+
+    <div class="electric violet thin slow">
+      <div class="eb-inner">
+        <div class="eb-border"><div class="eb-main"></div></div>
+        <div class="eb-glow-1"></div>
+        <div class="eb-glow-2"></div>
+        <div class="eb-overlay"></div>
+        <div class="eb-bg"></div>
+        <div class="eb-label">Thin Slow <span class="sub">.thin .slow</span></div>
+      </div>
+    </div>
+  </section>
+  <!-- Preset demo: starts with the original-card preset applied -->
+  <section class="demo-row" aria-label="Preset demo">
+    <div class="electric preset-original">
+      <div class="eb-inner">
+        <div class="eb-border"><div class="eb-main"></div></div>
+        <div class="eb-glow-1"></div>
+        <div class="eb-glow-2"></div>
+        <div class="eb-overlay"></div>
+        <div class="eb-bg"></div>
+        <div class="eb-label">Original Preset <span class="sub">preset-original</span></div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</main>
+</body>
+</html>
